@@ -1,296 +1,226 @@
 # NetSpective – Intelligent Network Behavior Analysis and Intrusion Detection
 
-## Project Overview
+### Sprint 2 – AI-Based Network Intrusion Detection and Cyberattack Classification System
 
-NetSpective is a machine learning-based network behavior analysis and intrusion detection project developed as part of the Anudip Foundation AIML Sprint 2 program.
-
-The project analyzes network traffic data to identify normal and malicious activities. It uses machine learning classification models to detect different types of network attacks and compares their performance to select an effective model.
-
-An interactive Streamlit dashboard is also developed to visualize network traffic patterns, compare model performance, explore attack insights, and predict network traffic behavior using uploaded data.
+**Domain:** Cybersecurity
 
 ---
 
-## Problem Statement
+## 1. Project Overview
 
-With the increasing use of digital networks, cybersecurity threats such as Denial of Service (DoS), Distributed Denial of Service (DDoS), Port Scanning, and Web Attacks have become major concerns.
+NetSpective is a network intrusion detection and cyberattack classification project developed using the CIC-IDS2017 dataset. It analyzes network traffic patterns and uses Machine Learning and Deep Learning techniques to identify benign and malicious activities and classify different cyberattacks.
 
-Identifying malicious network activities accurately is essential for improving network security.
+The project includes Exploratory Data Analysis (EDA), data preprocessing, model development, performance evaluation, anomaly detection, and an interactive Streamlit dashboard.
 
-NetSpective aims to analyze network traffic patterns and classify network activities as benign or malicious using machine learning techniques.
+## 2. Problem Statement
 
----
+Computer networks are increasingly exposed to cyber threats such as DoS, DDoS, Brute Force, and Web-based attacks. Identifying these threats within large volumes of network traffic is challenging.
 
-## Project Objectives
+NetSpective aims to develop a data-driven system that analyzes network traffic, detects potentially malicious activities, and classifies different categories of cyberattacks using Machine Learning techniques.
 
-- Analyze network traffic data and identify patterns.
-- Perform data cleaning and preprocessing.
-- Explore benign and malicious network activities through EDA.
-- Build and evaluate multiple machine learning models.
-- Optimize the best-performing classification model.
-- Apply anomaly detection using Isolation Forest.
-- Develop an interactive Streamlit dashboard.
-- Enable predictions using uploaded network traffic data.
+## 3. Project Objectives
 
----
+- Analyze network traffic using the CIC-IDS2017 dataset.
+- Perform Exploratory Data Analysis to identify traffic patterns.
+- Clean and preprocess network traffic records.
+- Develop and compare multiple Machine Learning and Deep Learning models.
+- Explore anomaly detection using Isolation Forest.
+- Build an interactive Streamlit dashboard for predictions and visualization.
 
-## Dataset Information
+## 4. Dataset Description
 
-**Dataset:** CIC-IDS2017
+**Dataset:** CIC-IDS2017  
+**Source:** [Hugging Face – CIC-IDS2017](https://huggingface.co/datasets/c01dsnap/CIC-IDS2017)
 
-**Source:** Canadian Institute for Cybersecurity – CIC-IDS2017 dataset, accessed through Hugging Face.
+| Dataset Details | Information |
+|---|---|
+| Original Records | 2,830,743 |
+| Total Columns | 79 |
+| Input Features | 78 |
+| Target Column | Label |
+| Data Format | CSV |
+| Classes | 15 (BENIGN + 14 attack categories) |
 
-**Dataset link:**  
-https://huggingface.co/datasets/c01dsnap/CIC-IDS2017
+The dataset contains normal network traffic and different cyberattack categories collected across five working days.
 
-The dataset contains network traffic records representing benign activities and different types of cyberattacks.
-
-### Dataset Summary
-
-| Description | Records |
-|---|---:|
-| Original dataset | Approximately 2.83 million |
-| Records after duplicate removal | 2,584,554 |
-| Features used for model training | 78 |
-| Machine learning sample | 114,321 |
-| Training records | 91,456 |
-| Testing records | 22,865 |
-
-The original dataset contains approximately 79 columns, including the target label. The machine learning dataset uses 78 input features.
-
-**Note:** The complete original dataset is not included in this repository. Refer to the dataset source above to obtain it.
-
----
-
-## Technologies Used
+## 5. Tools and Technologies
 
 | Category | Technologies |
 |---|---|
 | Programming Language | Python |
-| Data Analysis | Pandas, NumPy |
-| Data Processing | Dask |
-| Visualization | Matplotlib, Seaborn, Plotly |
-| Machine Learning | Scikit-learn |
-| Model Optimization | XGBoost |
+| Development Environment | Jupyter Notebook, VS Code |
+| Data Processing | Dask, Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn, XGBoost |
 | Deep Learning | TensorFlow, Keras |
 | Anomaly Detection | Isolation Forest |
+| Dashboard | Streamlit, Plotly |
 | Model Storage | Joblib |
-| Dashboard | Streamlit |
-| Development Tools | Jupyter Notebook, Anaconda, VS Code |
-| Version Control | Git, GitHub |
 
----
+## 6. Exploratory Data Analysis
 
-## Project Workflow
+EDA was performed to understand the distribution and characteristics of benign and malicious network traffic.
 
-1. Dataset collection
-2. Data loading and inspection
-3. Data cleaning and preprocessing
-4. Exploratory Data Analysis (EDA)
-5. Feature preparation
-6. Train-test splitting
-7. Machine learning model development
-8. Model evaluation and comparison
-9. XGBoost hyperparameter optimization
-10. Anomaly detection using Isolation Forest
-11. Model artifact saving
-12. Streamlit dashboard development
-
----
-
-## Exploratory Data Analysis (EDA)
-
-Exploratory Data Analysis was performed to understand the structure, distribution, and characteristics of the network traffic dataset.
-
-The analysis includes:
-
-- Dataset distribution
-- Benign and malicious traffic distribution
-- Attack type distribution
-- Correlation analysis
-- Selected network feature distributions
+Key analysis:
+- Benign vs. malicious traffic distribution.
+- Distribution of individual attack categories.
+- Network feature distributions.
+- Correlation analysis between selected features.
 
 ### EDA Visualizations
 
-#### 1. Dataset Distribution
+**6.1 Dataset Distribution**
 
-<!-- Upload: dataset_distribution.png to images/eda_visualizations/ -->
+[Insert Dataset Distribution Image Here]
 
-![Dataset Distribution](images/eda_visualizations/dataset_distribution.png)
 
-#### 2. Attack Distribution
+**6.2 Attack Distribution**
 
-<!-- Upload: attack_distribution.png to images/eda_visualizations/ -->
+[Insert Attack Distribution Image Here]
 
-![Attack Distribution](images/eda_visualizations/attack_distribution.png)
 
-#### 3. Correlation Heatmap
+**6.3 Network Feature Distribution**
 
-<!-- Upload: correlation_heatmap.png to images/eda_visualizations/ -->
+[Insert Network Feature Distribution Image Here]
 
-![Correlation Heatmap](images/eda_visualizations/correlation_heatmap.png)
 
-#### 4. Distribution of Selected Network Features
+**6.4 Correlation Heatmap**
 
-<!-- Upload: distribution_selected_network.png to images/eda_visualizations/ -->
+[Insert Correlation Heatmap Image Here]
 
-![Distribution of Selected Network Features](images/eda_visualizations/distribution_selected_network.png)
 
----
+## 7. Data Preprocessing
 
-## Machine Learning Models
+The original dataset contained 2,830,743 records and 79 columns.
 
-Multiple machine learning models were implemented and evaluated to identify the most effective model for network traffic classification.
+The following preprocessing steps were performed:
 
-The models developed include:
+1. Removed unnecessary whitespace from column names and labels.
+2. Removed duplicate records.
+3. Handled infinite and invalid values.
+4. Replaced missing values using median imputation.
+5. Encoded target labels using LabelEncoder.
+6. Applied StandardScaler for feature scaling.
+7. Used class weights where required to address class imbalance.
 
-1. Logistic Regression
-2. Random Forest
-3. XGBoost
-4. Artificial Neural Network (ANN)
-5. Optimized XGBoost
+**Final cleaned dataset:** 2,584,554 records.
 
-### Model Performance Comparison
+A stratified sample of 114,321 records was selected for model development.
+
+| Dataset Split | Records |
+|---|---:|
+| Training Set (80%) | 91,456 |
+| Testing Set (20%) | 22,865 |
+
+## 8. Model Development and Evaluation
+
+Five approaches were implemented and evaluated for network intrusion detection and classification.
 
 | Model | Accuracy | Macro F1-Score |
 |---|---:|---:|
 | Logistic Regression | 95.04% | 76.00% |
 | Random Forest | 99.14% | 91.61% |
 | XGBoost | 99.31% | 92.76% |
-| Artificial Neural Network | 95.71% | 81.56% |
-| Optimized XGBoost | **99.34%** | **93.57%** |
+| Artificial Neural Network (ANN) | 95.71% | 81.56% |
+| **Optimized XGBoost** | **99.34%** | **93.57%** |
+
+### 8.1 Optimized XGBoost
+
+RandomizedSearchCV was used to optimize the XGBoost model.
+
+**Selected parameters:**
+
+- `n_estimators`: 200
+- `max_depth`: 6
+- `learning_rate`: 0.2
+- `subsample`: 0.8
+
+The optimized XGBoost model achieved the highest accuracy and macro F1-score among the evaluated classification models.
 
 ### Model Comparison Visualizations
 
-#### 1. Accuracy Comparison
+**8.2 Model Accuracy Comparison**
 
-<!-- Upload: accuracy_comparison.png to images/model_comparison/ -->
+[Insert Model Accuracy Comparison Image Here]
 
-![Accuracy Comparison](images/model_comparison/accuracy_comparison.png)
 
-#### 2. Macro F1-Score Comparison
+**8.3 Model F1-Score Comparison**
 
-<!-- Upload: f1_score_comparison.png to images/model_comparison/ -->
+[Insert Model F1-Score Comparison Image Here]
 
-![F1 Score Comparison](images/model_comparison/f1_score_comparison.png)
 
-#### 3. Confusion Matrix
+**8.4 Confusion Matrix**
 
-<!-- Upload: confusion_matrix.png to images/model_comparison/ -->
+[Insert Confusion Matrix Image Here]
 
-![Confusion Matrix](images/model_comparison/confusion_matrix.png)
 
-#### 4. XGBoost Model Results
+**8.5 XGBoost Feature Importance**
 
-<!-- Upload: xgboost.png to images/model_comparison/ -->
+[Insert Feature Importance Image Here]
 
-![XGBoost Results](images/model_comparison/xgboost.png)
 
-#### 5. Feature Importance – XGBoost
+## 9. Anomaly Detection – Isolation Forest
 
-<!-- Upload: features_xgboost.png to images/model_comparison/ -->
+Isolation Forest was explored as an unsupervised anomaly detection technique.
 
-![XGBoost Feature Importance](images/model_comparison/features_xgboost.png)
+- Trained using benign training records.
+- Evaluated on 22,865 test records.
+- Identified 1,322 records as anomalies.
 
-#### 6. Model Performance Comparison
-
-<!-- Upload: performance_comparison.png to images/model_comparison/ -->
-
-![Model Performance Comparison](images/model_comparison/performance_comparison.png)
-
----
-
-## Optimized XGBoost Model
-
-Among the evaluated classification models, Optimized XGBoost achieved the best overall performance on the held-out test sample.
-
-### Optimization Parameters
-
-| Parameter | Value |
+| Metric | Result |
 |---|---:|
-| Subsample | 0.8 |
-| Number of Estimators | 200 |
-| Maximum Depth | 6 |
-| Learning Rate | 0.2 |
+| Accuracy | 22.99% |
+| Precision | 97.50% |
+| Recall | 6.83% |
+| F1-Score | 12.77% |
 
-### Final Performance
+The model achieved high anomaly precision but low recall, indicating that it identified relatively few of the malicious records.
 
-- Accuracy: **99.34%**
-- Macro F1-Score: **93.57%**
+**Anomaly Detection Visualization**
 
-The optimized XGBoost model was selected for the dashboard prediction functionality.
+[Insert Anomaly Detection Image Here]
 
----
 
-## Anomaly Detection
+## 10. NetSpective Streamlit Dashboard
 
-Isolation Forest was implemented as an additional unsupervised anomaly detection approach.
+An interactive Streamlit dashboard was developed to demonstrate the project results and model predictions.
 
-The model was trained using benign network traffic to identify unusual patterns in the test data.
+**Dashboard Features:**
 
-### Anomaly Detection Results
+- **Overview:** Displays the project summary and key metrics.
+- **Model Performance:** Compares the performance of different models.
+- **Attack Insights:** Presents network attack categories and related analysis.
+- **Prediction Centre:** Accepts network traffic data for model predictions.
+- **About Project:** Displays project information and details.
 
-- Benign training records: 16,001
-- Test records evaluated: 22,865
-- Detected anomalies: 1,322
-- F1-Score: 0.1277
+### Dashboard Screenshots
 
-### Anomaly Detection Visualization
+**10.1 Overview**
 
-<!-- Upload: anomaly_detection.png to images/model_comparison/ -->
+[Insert NetSpective Overview Screenshot Here]
 
-![Anomaly Detection](images/model_comparison/anomaly_detection.png)
 
----
+**10.2 Model Performance**
 
-## Streamlit Dashboard
+[Insert Model Performance Screenshot Here]
 
-An interactive Streamlit dashboard was developed to present the project results in an accessible and user-friendly format.
 
-The dashboard contains the following pages:
+**10.3 Attack Insights**
 
-### 1. Overview
+[Insert Attack Insights Screenshot Here]
 
-Provides a summary of the NetSpective project and key network traffic information.
 
-<!-- Upload: netspective_overview.png to images/dashboard_screenshots/ -->
+**10.4 Prediction Centre**
 
-![NetSpective Overview](images/dashboard_screenshots/netspective_overview.png)
+[Insert Prediction Centre Screenshot Here]
 
-### 2. Model Performance
 
-Displays model evaluation metrics and performance comparisons.
+**10.5 About Project**
 
-<!-- Upload: model_performance.png to images/dashboard_screenshots/ -->
+[Insert About Project Screenshot Here]
 
-![Model Performance](images/dashboard_screenshots/model_performance.png)
 
-### 3. Attack Insights
-
-Provides insights into different network attack categories and traffic patterns.
-
-<!-- Upload: attack_insights.png to images/dashboard_screenshots/ -->
-
-![Attack Insights](images/dashboard_screenshots/attack_insights.png)
-
-### 4. Prediction Centre
-
-Allows users to upload network traffic data and obtain predictions using the trained classification model.
-
-<!-- Upload: prediction_centre.png to images/dashboard_screenshots/ -->
-
-![Prediction Centre](images/dashboard_screenshots/prediction_centre.png)
-
-### 5. About Project
-
-Displays project information, objectives, and details about the technologies used.
-
-<!-- Upload: about_project.png to images/dashboard_screenshots/ -->
-
-![About Project](images/dashboard_screenshots/about_project.png)
-
----
-
-## Project Structure
+## 11. Project Structure
 
 ```text
 NetSpective/
@@ -300,30 +230,12 @@ NetSpective/
 │   └── dataset_source.txt
 │
 ├── notebooks/
-│   └── NetSpective_Project.ipynb
+│   └── Netspective Sprint 2_Lavanya.ipynb
 │
 ├── images/
 │   ├── eda_visualizations/
-│   │   ├── dataset_distribution.png
-│   │   ├── attack_distribution.png
-│   │   ├── correlation_heatmap.png
-│   │   └── distribution_selected_network.png
-│   │
 │   ├── model_comparison/
-│   │   ├── accuracy_comparison.png
-│   │   ├── anomaly_detection.png
-│   │   ├── confusion_matrix.png
-│   │   ├── xgboost.png
-│   │   ├── f1_score_comparison.png
-│   │   ├── features_xgboost.png
-│   │   └── performance_comparison.png
-│   │
 │   └── dashboard_screenshots/
-│       ├── netspective_overview.png
-│       ├── model_performance.png
-│       ├── attack_insights.png
-│       ├── prediction_centre.png
-│       └── about_project.png
 │
 ├── model/
 │   ├── optimized_xgboost_model.pkl
@@ -341,95 +253,60 @@ NetSpective/
 └── requirements.txt
 ```
 
-*Note: The notebook filename and dashboard folder contents should be updated in this structure if your actual filenames differ. Include any additional configuration files or folders that your dashboard requires.*
+## 12. Installation and Execution
 
----
-
-## Installation and Execution
-
-### 1. Clone the Repository
+### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/NetSpective.git
+git clone <your-repository-url>
 ```
 
-### 2. Navigate to the Project Folder
+### Step 2: Navigate to the Project Folder
 
 ```bash
 cd NetSpective
 ```
 
-### 3. Install Dependencies
+### Step 3: Install Required Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the Streamlit Dashboard
+### Step 4: Run the Streamlit Dashboard
 
 ```bash
 cd dashboard
 python -m streamlit run dashboard.py
 ```
 
-The dashboard will open in your default browser.
+The dashboard will open in your browser.
 
-**Important:** Keep the `model` and `results` folders in their original locations. The dashboard code should use the corresponding paths to load the saved model artifacts and performance results.
+## 13. Key Results
 
----
+- Processed approximately 2.83 million original network traffic records.
+- Prepared a cleaned dataset containing 2,584,554 records.
+- Analyzed 15 traffic classes.
+- Developed and evaluated multiple classification models.
+- Achieved **99.34% accuracy** and **93.57% macro F1-score** using optimized XGBoost.
+- Explored anomaly detection using Isolation Forest.
+- Developed an interactive Streamlit dashboard for network traffic predictions and analysis.
 
-## Model Artifacts
+## 14. Future Enhancements
 
-The following trained model files are included in the `model/` directory:
+- Integrate real-time network traffic monitoring.
+- Explore improved anomaly detection techniques.
+- Evaluate the models on additional network traffic datasets.
+- Enhance dashboard functionality and prediction capabilities.
 
-| File | Description |
-|---|---|
-| optimized_xgboost_model.pkl | Optimized XGBoost classification model |
-| label_encoder.pkl | Encodes and decodes target labels |
-| feature_names.pkl | Stores the model input feature names |
+## 15. Author
 
-The `results/` directory contains the model performance report.
+**Lavanya Suresh**
 
----
-
-## Key Results
-
-- Processed approximately 2.58 million records after duplicate removal.
-- Performed exploratory analysis of network traffic patterns.
-- Developed and compared multiple machine learning models.
-- Achieved 99.34% accuracy and 93.57% Macro F1-Score with Optimized XGBoost on the held-out test sample.
-- Implemented Isolation Forest for anomaly detection.
-- Developed an interactive Streamlit dashboard.
-- Enabled network traffic prediction through file uploads.
+- **Organization:** Anudip Foundation
+- **Course:** Artificial Intelligence and Machine Learning (AIML)
+- **Batch Code:** ANP-D7444
 
 ---
 
-## Future Enhancements
-
-- Evaluate the model on additional and more recent network traffic datasets.
-- Improve the detection of less frequent attack categories.
-- Explore real-time network traffic monitoring.
-- Enhance anomaly detection performance.
-- Extend the dashboard with additional security insights.
-
----
-
-## Conclusion
-
-NetSpective demonstrates how data analysis and machine learning can be applied to network behavior analysis and intrusion detection.
-
-By combining exploratory data analysis, classification models, anomaly detection, and an interactive Streamlit dashboard, the project provides a structured approach to identifying and understanding different network traffic activities.
-
-The project also demonstrates the practical application of machine learning techniques in the cybersecurity domain.
-
----
-
-## Disclaimer
-
-This project was developed for educational and academic purposes as part of the Anudip Foundation AIML Sprint 2 program. The model results are based on the selected CIC-IDS2017 dataset and experimental evaluation. They should not be considered a guarantee of performance in real-world production network environments.
-
----
-
-**Project:** NetSpective – Intelligent Network Behavior Analysis and Intrusion Detection  
-**Domain:** Artificial Intelligence, Machine Learning and Cybersecurity  
-**Program:** Anudip Foundation – AIML Sprint 2
+*This project was developed as part of the Anudip Foundation AIML Sprint 2 program.*
