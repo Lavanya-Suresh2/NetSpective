@@ -1,6 +1,0 @@
-Model,Accuracy,Macro F1-Score
-Logistic Regression,0.9504,0.76
-Random Forest,0.9914,0.9161
-XGBoost,0.9931,0.9276
-ANN,0.9571,0.8156
-Optimized XGBoost,0.993352285151979,0.9357317248364058
