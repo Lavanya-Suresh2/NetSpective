@@ -70,23 +70,23 @@ Key analysis:
 ### EDA Visualizations
 
 **6.1 Dataset Distribution**
+<img width="692" height="522" alt="dataset_distribution" src="https://github.com/user-attachments/assets/5513f0d1-5e1d-41c5-a4e5-db16738fc79d" />
 
-[Insert Dataset Distribution Image Here]
 
 
 **6.2 Attack Distribution**
 
-[Insert Attack Distribution Image Here]
+<img width="1421" height="672" alt="attack_distribution" src="https://github.com/user-attachments/assets/1fc69b05-e316-4077-a828-2816f56c0405" />
 
 
 **6.3 Network Feature Distribution**
 
-[Insert Network Feature Distribution Image Here]
+<img width="931" height="712" alt="distribution_selected_network" src="https://github.com/user-attachments/assets/b502a963-d77d-46ad-92c9-55d5ad902cee" />
 
 
 **6.4 Correlation Heatmap**
 
-[Insert Correlation Heatmap Image Here]
+<img width="1132" height="787" alt="correlation_heat_map" src="https://github.com/user-attachments/assets/4a3e4366-868e-42a0-ae42-d7ac64274a9b" />
 
 
 ## 7. Data Preprocessing
@@ -141,22 +141,24 @@ The optimized XGBoost model achieved the highest accuracy and macro F1-score amo
 
 **8.2 Model Accuracy Comparison**
 
-[Insert Model Accuracy Comparison Image Here]
+<img width="922" height="426" alt="accuracy_comparison" src="https://github.com/user-attachments/assets/cf9ff30b-c3f3-4590-b9f8-1675a60a427a" />
 
 
 **8.3 Model F1-Score Comparison**
 
-[Insert Model F1-Score Comparison Image Here]
+<img width="892" height="412" alt="f1score_comparison" src="https://github.com/user-attachments/assets/06808ac4-6510-432e-8385-2ed68b1dcfda" />
+
 
 
 **8.4 Confusion Matrix**
 
-[Insert Confusion Matrix Image Here]
+<img width="927" height="745" alt="confusion_matrix_xgboost" src="https://github.com/user-attachments/assets/4eb82146-426d-45e4-a6a3-cb129c988fcb" />
+
 
 
 **8.5 XGBoost Feature Importance**
 
-[Insert Feature Importance Image Here]
+<img width="952" height="582" alt="features_xgboost" src="https://github.com/user-attachments/assets/90e936b4-1eff-4b34-b565-284be4211f26" />
 
 
 ## 9. Anomaly Detection – Isolation Forest
@@ -178,7 +180,8 @@ The model achieved high anomaly precision but low recall, indicating that it ide
 
 **Anomaly Detection Visualization**
 
-[Insert Anomaly Detection Image Here]
+<img width="650" height="410" alt="anomaly_detection" src="https://github.com/user-attachments/assets/9d82e5a3-c69c-489d-8080-bf22ced9f3a5" />
+
 
 
 ## 10. NetSpective Streamlit Dashboard
@@ -197,27 +200,28 @@ An interactive Streamlit dashboard was developed to demonstrate the project resu
 
 **10.1 Overview**
 
-[Insert NetSpective Overview Screenshot Here]
+<img width="1896" height="672" alt="netspective_overview" src="https://github.com/user-attachments/assets/5b50044c-d0e0-4fe9-9051-784e2172cf35" />
 
 
 **10.2 Model Performance**
 
-[Insert Model Performance Screenshot Here]
+<img width="1656" height="667" alt="model_performance" src="https://github.com/user-attachments/assets/0480f305-9b30-4d71-8ddd-0fcfde3523e3" />
 
 
 **10.3 Attack Insights**
 
-[Insert Attack Insights Screenshot Here]
+<img width="1711" height="712" alt="attack_insights" src="https://github.com/user-attachments/assets/ede377fe-4ba0-434c-baa4-82db8863f99e" />
 
 
 **10.4 Prediction Centre**
 
-[Insert Prediction Centre Screenshot Here]
+<img width="1771" height="660" alt="prediction_centre" src="https://github.com/user-attachments/assets/2fa8e092-5abc-4383-8e27-5618fa361a27" />
 
 
 **10.5 About Project**
 
-[Insert About Project Screenshot Here]
+<img width="1616" height="680" alt="about_project" src="https://github.com/user-attachments/assets/c5d3db67-fe52-4cc0-b55d-1d6d704a5b0f" />
+
 
 
 ## 11. Project Structure
