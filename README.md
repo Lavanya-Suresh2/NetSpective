@@ -301,12 +301,9 @@ The dashboard will open in your browser.
 
 ## 15. Author
 
-**Lavanya Suresh**
-
-- **Organization:** Anudip Foundation
-- **Course:** Artificial Intelligence and Machine Learning (AIML)
-- **Batch Code:** ANP-D7444
-
----
-
-*This project was developed as part of the Anudip Foundation AIML Sprint 2 program.*
+* **Name:** Lavanya Suresh
+* **Student ID:** 
+  AF05309269	
+* **Organization:** Anudip Foundation
+* **Course:** AIML
+* **Batch Code:** ANP-D7444
