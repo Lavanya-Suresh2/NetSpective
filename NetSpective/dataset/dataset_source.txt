@@ -1,0 +1,7 @@
+Dataset Name: CIC-IDS2017
+Dataset Provider: Canadian Institute for Cybersecurity
+Dataset Source: https://huggingface.co/datasets/c01dsnap/CIC-IDS2017
+Original Dataset Size: Approximately 2.8 million records
+Input Features: 78
+Target Column: Label
+Purpose: Network Intrusion Detection
