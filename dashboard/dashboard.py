@@ -52,6 +52,75 @@ st.markdown("""
     }
     .stButton>button:hover, .stDownloadButton>button:hover { background:#209BCB; color:white; }
     hr { border-color: #294363; }
+    /* Improve visibility of all main content */
+.stApp p,
+.stApp li,
+.stApp span,
+.stApp label,
+.stApp .stMarkdown {
+    color: #EAF2FF !important;
+}
+
+/* Improve visibility of headings */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4 {
+    color: #FFFFFF !important;
+}
+
+/* Improve visibility of captions and help text */
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: #B8CBE3 !important;
+}
+
+/* Improve text inside input fields */
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"] {
+    color: #FFFFFF !important;
+    background-color: #142746 !important;
+}
+
+/* Improve dataframe and table readability */
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    color: #FFFFFF !important;
+}
+/* Make Plotly chart text visible */
+.js-plotly-plot .plotly text {
+    fill: #EAF2FF !important;
+}
+
+/* Improve chart axis labels and titles */
+.js-plotly-plot .gtitle,
+.js-plotly-plot .xtitle,
+.js-plotly-plot .ytitle {
+    fill: #FFFFFF !important;
+}
+
+/* Improve chart legends */
+.js-plotly-plot .legend text {
+    fill: #EAF2FF !important;
+}
+
+/* Improve chart hover labels */
+.js-plotly-plot .hovertext text {
+    fill: #FFFFFF !important;
+}
+
+/* Improve Streamlit dataframe text */
+[data-testid="stDataFrame"] *,
+[data-testid="stTable"] * {
+    color: #EAF2FF !important;
+}
+
+/* Improve captions */
+[data-testid="stCaptionContainer"] * {
+    color: #B8CBE3 !important;
+}
+</style>
 </style>
 """, unsafe_allow_html=True)
 
