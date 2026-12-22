@@ -2,7 +2,15 @@
 
 ### Sprint 2 – AI-Based Network Intrusion Detection and Cyberattack Classification System
 
+**[🚀 Live Streamlit Dashboard](https://netspective-ax4gqck55afjxjeybbfwzm.streamlit.app/)**
+
 **Domain:** Cybersecurity
+
+---
+
+## Quick Navigation
+
+[Project Overview](#1-project-overview) · [Problem Statement](#2-problem-statement) · [Objectives](#3-project-objectives) · [Dataset](#4-dataset-description) · [Tools & Technologies](#5-tools-and-technologies) · [EDA](#6-exploratory-data-analysis) · [Preprocessing](#7-data-preprocessing) · [Model Development](#8-model-development-and-evaluation) · [Anomaly Detection](#9-anomaly-detection--isolation-forest) · [Streamlit Dashboard](#10-netspective-streamlit-dashboard) · [Project Structure](#11-project-structure) · [Installation](#12-installation-and-execution) · [Key Results](#13-key-results) · [Future Enhancements](#14-future-enhancements) · [Author](#15-author)
 
 ---
 
